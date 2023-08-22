@@ -1,4 +1,4 @@
-# Deliverable 1: Project Definition and Software Requirements Specification
+> **Deliverable 1: Project Definition and Software Requirements Specification**
 # 1. Introduction
 ## 1.1. Purpose
 This software aims to solve problems in event management, such as poor administration and conflicts between the client and the space supplier. But most importantly, the idea is to solve the time problem, as this is one of the biggest issues when booking events. Therefore, this software would provide many spaces on a single page to make finding the perfect place at the perfect time easier.
