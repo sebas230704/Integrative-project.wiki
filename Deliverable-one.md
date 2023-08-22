@@ -111,7 +111,7 @@ e)	Data formats: Text and numbers
 f)	Relationships to other inputs/outputs: Later they are going to be displayed for other users to fetch them.
 
 
-### 3.2. Functions
+## 3.2. Functions
 1.	User Registration: Users must be able to register on the platform by providing basic information such as name, email address, and password.
 2.	Login: Users must be able to log into their accounts using their credentials.
 3.	Event Creation: Organizers should be able to create new events by providing details such as name, date, time, location, and description.
