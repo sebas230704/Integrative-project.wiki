@@ -1,46 +1,19 @@
-# Deliverable 2: Solution design + Functionality preview 
+>  Deliverable 2: Solution design + Functionality preview 
 
 # 1. Architecture & Data 
 ## 1.1. Deployment Diagram
-[Create a Deployment Diagram that illustrates the integration of various system elements, including software, hardware, and networks, to achieve the necessary functionality. This diagram should be a refined version of the high-level design diagram. Construct the diagram using GenMyModel, ensuring strict adherence to the graphical notation standards of UML. For each node, detail the technologies to be used, including names and, if applicable, versions of those technologies.
 
+![Deployment Diagram](https://github.com/sebas230704/Integrative-project/assets/140967712/7ee451f0-7da7-4e3e-b459-54009b24ee74)
 
-Guidelines and examples:
-https://www.youtube.com/watch?v=o5kOHVZ08o0 
-https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-deployment-diagram/
-https://www.ibm.com/support/knowledgecenter/SS8PJ7_9.5.0/com.ibm.xtools.modeler.doc/topics/cdepd.html
-https://creately.com/blog/diagrams/deployment-diagram-tutorial/
-https://www.tutorialspoint.com/uml/uml_deployment_diagram.htm
-https://www.lucidchart.com/pages/uml-deployment-diagram]
+## 1.2. Component Diagram 
 
-1.2. Component Diagram 
+![Diagrama de componentes](https://github.com/sebas230704/Integrative-project/assets/140967712/fa40f3cf-6187-4a53-8406-5c691dda40ab)
 
+## 1.3. Data Model
 
+![WhatsApp Image 2023-09-01 at 3 32 02 PM (1)](https://github.com/sebas230704/Integrative-project/assets/140967712/be0e44ee-e798-4cee-a842-8b4e6b9ef207)
 
-
-
-
-
-
-
-
-
-
-
-
-1.3. Data Model
-[Make a Relational Database Model (RDS) as a refined version of the domain model. This diagram should be designed using GenMyModel and adhere to the graphical notation rules for RDSs.
-
-Guidelines and examples: 
-https://www.youtube.com/watch?v=6ey2CXVXpJ0&t=12s]
-
-
-
-
-
-
-
-2. Mockups
+# 2. Mockups
 
 
 [Represent graphically (at wireframe or mockup level) each of the views or windows of the solution, keeping in mind that the graphs should answer the following questions:
@@ -54,13 +27,14 @@ https://brainhub.eu/blog/difference-between-wireframe-mockup-prototype/]
 
 
 
-3. Repository 
+# 3. Repository 
+Link : sadasd
 [Create a GitHub repository containing commits from each team member. Ensure that each commit includes descriptive and clear comments.
 In the README file include the following information:
 - A list of required libraries that need to be installed before executing the program.
 - Instructions for running the program, along with any necessary commands and their respective parameters.]
 
-4. Video
+# 4. Video
 Add the link to the video, ensuring access (YouTube, Vimeo).
 All members must appear at some point in the video.
 Length of the video: 00:04:00 to 00:05:00 minutes.
@@ -77,7 +51,7 @@ Explanation (but not reading) of the requirements addressed for this delivery [0
 Evidence of compliance with planned requirements for this iteration [00:02:00 minutes].
 
 
-5. Project management 
+# 5. Project management 
 Record weekly meetings (each student should answer: What did you do last week? What are you going to do this week? Are there any obstacles in the way?).
 Report retrospective (the team must answer: What should we continue to do (best practices)? What should we start doing (process improvements)? What should we stop doing (process problems and bottlenecks)?). 
 Develop class assignments and add them to the wiki. 
