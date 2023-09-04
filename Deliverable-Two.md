@@ -3,7 +3,7 @@
 # 1. Architecture & Data 
 ## 1.1. Deployment Diagram
 
-![Deployment Diagram](https://github.com/sebas230704/Integrative-project/assets/140967712/7ee451f0-7da7-4e3e-b459-54009b24ee74)
+![UML Deployment Diagram](https://github.com/sebas230704/Integrative-project/assets/140967712/f24f0771-8f9a-4dc8-b231-28356f906e26)
 
 ## 1.2. Component Diagram 
 
