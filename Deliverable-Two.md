@@ -15,7 +15,8 @@
 
 # 2. Mockups
 
-![image](https://github.com/sebas230704/Integrative-project/assets/140967712/60ccc28f-4874-4c7c-88e7-5274a611e7e5)
+![image](https://github.com/sebas230704/Integrative-project/assets/140967712/6cccbd59-754c-4e39-9633-740785b6052a)
+
 Figma Link: https://www.figma.com/file/9ZZ7XnlmzFk2SJWNYs2OUg/Untitled?type=design&node-id=0-1&mode=design&t=pMfw3QvvByBGewTx-0
 
 # 3. Repository 
