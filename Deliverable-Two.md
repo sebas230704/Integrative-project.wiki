@@ -15,24 +15,11 @@
 
 # 2. Mockups
 
-
-[Represent graphically (at wireframe or mockup level) each of the views or windows of the solution, keeping in mind that the graphs should answer the following questions:
-1. What? The main content groups. 
-2. Where? The structure of the information. 
-3. How? The basic description and visualization of the user-interface interaction.
-
-Guidelines and examples:
-https://www.mockplus.com/blog/post/wireframe-mockup-prototype-selection-of-prototyping-tools
-https://brainhub.eu/blog/difference-between-wireframe-mockup-prototype/]
-
-
+![image](https://github.com/sebas230704/Integrative-project/assets/140967712/60ccc28f-4874-4c7c-88e7-5274a611e7e5)
+Figma Link: https://www.figma.com/file/9ZZ7XnlmzFk2SJWNYs2OUg/Untitled?type=design&node-id=0-1&mode=design&t=pMfw3QvvByBGewTx-0
 
 # 3. Repository 
-Link : sadasd
-[Create a GitHub repository containing commits from each team member. Ensure that each commit includes descriptive and clear comments.
-In the README file include the following information:
-- A list of required libraries that need to be installed before executing the program.
-- Instructions for running the program, along with any necessary commands and their respective parameters.]
+Link : https://github.com/sebas230704/Integrative-project/blob/main/README.md
 
 # 4. Video
 Add the link to the video, ensuring access (YouTube, Vimeo).
