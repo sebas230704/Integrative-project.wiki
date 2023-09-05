@@ -11,13 +11,11 @@
 
 ## 1.3. Data Model
 
-![WhatsApp Image 2023-09-01 at 3 32 02 PM (1)](https://github.com/sebas230704/Integrative-project/assets/140967712/be0e44ee-e798-4cee-a842-8b4e6b9ef207)
+![WhatsApp Image 2023-09-04 at 10 00 15 PM](https://github.com/sebas230704/Integrative-project/assets/140967712/ef97ca72-e14a-4144-ae3a-8fe4ba75a83d)
 
 # 2. Mockups
 
-![WhatsApp Image 2023-09-04 at 9 32 36 PM](https://github.com/sebas230704/Integrative-project/assets/140967712/b9f4c8f5-5339-43a4-ae21-c91e2e328393)
-
-
+![image](https://github.com/sebas230704/Integrative-project/assets/140967712/60ccc28f-4874-4c7c-88e7-5274a611e7e5)
 Figma Link: https://www.figma.com/file/9ZZ7XnlmzFk2SJWNYs2OUg/Untitled?type=design&node-id=0-1&mode=design&t=pMfw3QvvByBGewTx-0
 
 # 3. Repository 
