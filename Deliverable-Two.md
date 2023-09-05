@@ -23,9 +23,9 @@ Link : https://github.com/sebas230704/Integrative-project/blob/main/README.md
 
 # 4. Video
 
-https://youtu.be/p-lqYX44Xk4
+Link : https://youtu.be/p-lqYX44Xk4
 
 # 5. Project management 
 
-https://github.com/users/sebas230704/projects/2
+Link : https://github.com/users/sebas230704/projects/2
 
