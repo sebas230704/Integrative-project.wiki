@@ -15,7 +15,8 @@
 
 # 2. Mockups
 
-![image](https://github.com/sebas230704/Integrative-project/assets/140967712/60ccc28f-4874-4c7c-88e7-5274a611e7e5)
+![WhatsApp Image 2023-09-04 at 9 32 36 PM (1)](https://github.com/sebas230704/Integrative-project/assets/140967712/6569e0da-2b2a-4b96-bdf5-09bf0527b873)
+
 Figma Link : https://www.figma.com/file/9ZZ7XnlmzFk2SJWNYs2OUg/Untitled?type=design&node-id=0-1&mode=design&t=pMfw3QvvByBGewTx-0
 
 # 3. Repository 
