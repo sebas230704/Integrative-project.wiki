@@ -9,4 +9,5 @@
 ![DataEntrega2](https://github.com/sebas230704/Integrative-project/assets/140967712/ef97ca72-e14a-4144-ae3a-8fe4ba75a83d)
 
 # 2. Corporate image
-La identidad de nuestra marca
+![WhatsApp Image 2023-10-22 at 6.18.48 PM]
+La identidad de nuestra marca está marcada por el deseo que tenemos de 
