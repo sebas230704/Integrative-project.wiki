@@ -6,4 +6,4 @@
 ![ComponentEntrega2](https://github.com/sebas230704/Integrative-project/assets/140967712/9f4b118a-a963-48b6-98c0-c794144a6620)
 
 ## 1.3. Data Model
-![DataEntrega2]
+![DataEntrega2](https://github.com/sebas230704/Integrative-project/assets/140967712/ef97ca72-e14a-4144-ae3a-8fe4ba75a83d)
