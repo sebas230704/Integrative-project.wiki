@@ -3,4 +3,4 @@
 ![DeploymentEntrega2](https://github.com/sebas230704/Integrative-project/assets/140967712/cf87f452-9ac7-4182-a808-26d9948f1c91)
 
 ## 1.2. Component Diagram
-![ComponentEntrega2](https://github.com/sebas230704/Integrative-project/assets/140967712/9f4b118a-a963-48b6-98c0-c794144a6620)
+![ComponentEntrega2]
