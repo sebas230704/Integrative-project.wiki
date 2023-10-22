@@ -4,3 +4,6 @@
 
 ## 1.2. Component Diagram
 ![ComponentEntrega2]
+
+## 1.3. Data Model
+![DataEntrega2]
