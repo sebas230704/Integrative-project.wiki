@@ -17,7 +17,7 @@ La identidad de nuestra marca está marcada por el deseo que tenemos de ayudar a
 Link: https://github.com/sebas230704/Integrative-project
 
 # 4. Video
-Link:
+Link: https://youtu.be/A_OEXIlA6s8
 
 # 5. Project Management
 Link: https://github.com/users/sebas230704/projects/2
