@@ -20,4 +20,4 @@ Link: https://github.com/sebas230704/Integrative-project
 Link:
 
 # 5. Project Management
-Link: 
+Link: https://github.com/users/sebas230704/projects/2
