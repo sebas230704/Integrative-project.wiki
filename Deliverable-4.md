@@ -13,3 +13,12 @@
 
 # 2. Poster
 ![Infografía](https://github.com/sebas230704/Integrative-project/blob/main/EntregasTeoricas/InfografiaEntregaFinal.jpg)
+
+# 3. Usability analysis
+| Comment/observation | Possible improvement action | Improvement implementation (Yes/no) |
+| :---:         |     :---:      |          :---: |
+||||
+
+# 4. Future work
+
+# 5. Video
