@@ -1,6 +1,6 @@
 # 1. Project requirements
-| Requirement |     Requirement |Developed (Yes/No)|
-| identifier  |                 |                  |
+| Requirement |     Requirement |Developed (YesNo)|
+| identifier  |                 |                 |
 | ------------- | ------------- |----------|
 | Content Cell  | Content Cell  |          |
 | Content Cell  | Content Cell  |          |
