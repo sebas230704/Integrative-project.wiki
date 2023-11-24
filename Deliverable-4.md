@@ -18,7 +18,10 @@
 # 3. Usability analysis
 | Comment/observation | Possible improvement action | Improvement implementation (Yes/no) |
 | :---:         |     :---:      |          :---: |
-||||
+|Facilitar inicio de sesión|Implementar inicio de sesión con redes sociales o Gmail|No|
+|Simplificar interfaz|Hacer accesibles funciones de crear evento y proveer espacio|Si|
+|Mejorar home|Reformular la estructura de la página inicial y mostrar los eventos de mejor forma|Si|
+|Recuperar contraseña|Implementar una característica para recuperar contraseña a través de correo|No|
 
 # 4. Future work
 The main objective in the future is implementing all of the requirements related to offering a service for an event, such as adding a secton where non-organizers can publish their services and fees, and another one where organizers can navigate and filter based on their needs, and afterwards start communication with the person who offers the service. Alongside with this function, we would like to implement a chat system with organizers, space supplier and in general people who are involved in an event's organization stage, this to ease all the process and offer a tool aside from the traditional ones, like phone calls or Emailing. Way ahead in the project and when a good part of the functions ar working perfectly, it would be interesting to deploy it on a controlled environment for testing purposes.
