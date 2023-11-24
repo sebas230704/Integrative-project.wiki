@@ -1,5 +1,6 @@
 # 1. Project requirements
-| Requirement identifier  | Rquirement|
+| Requirement |     Requirement |
+| identifier  |                 |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
