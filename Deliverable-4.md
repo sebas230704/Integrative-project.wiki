@@ -10,6 +10,8 @@
 |Supply space|I, as a user, want to provide my space for people to rent it and host their events|Yes|
 |Look for services|I, as an event organizer, want to be able to search for and hire supplier services such as decoration, sound installation, etc. to ensure that the event runs correctly.|No|
 |Like an event|I, as user want to like an event that catches my attention|Yes|
+|Chat with involved people|
+I, as an organizer, want a tool to communicate with the people involved in the event to have full control of the administration.|No|
 
 # 2. Poster
 ![Infografía](https://github.com/sebas230704/Integrative-project/blob/main/EntregasTeoricas/InfografiaEntregaFinal.jpg)
@@ -20,5 +22,6 @@
 ||||
 
 # 4. Future work
+The main objective in the future is implementing all of the requirements related to offering a service for an event, such as adding a secton where non-organizers can publish their services and fees, and another one where organizers can navigate and filter based on their needs, and afterwards start communication with the person who offers the service. Alongside with this function, we would like to implement a chat system with organizers, space supplier and in general people who are involved in an event's organization stage, this to ease all the process and offer a tool aside from the traditional ones, like phone calls or Emailing. Way ahead in the project and when a good part of the functions ar working perfectly, it would be interesting to deploy it on a controlled environment for testing purposes.
 
 # 5. Video
