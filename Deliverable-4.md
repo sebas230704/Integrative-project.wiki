@@ -13,7 +13,7 @@
 |Chat with involved people|I, as an organizer, want a tool to communicate with the people involved in the event to have full control of the administration.|No|
 
 # 2. Poster
-![Infografía](https://github.com/sebas230704/Integrative-project/blob/main/EntregasTeoricas/InfografiaEntregaFinal.jpg)
+![Infografía final](https://github.com/sebas230704/Integrative-project/blob/main/EntregasTeoricas/Infografía%20entrega%20final%20truetrue.jpg)
 
 # 3. Usability analysis
 | Comment/observation | Possible improvement action | Improvement implementation (Yes/no) |
