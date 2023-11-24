@@ -1,6 +1,5 @@
 # 1. Project requirements
-| Requirement |     Requirement | Developed (Yes/No) |
-| identifier  |                 |                   |
-| ------------- | ------------- |----------|
-| Content Cell  | Content Cell  |          |
-| Content Cell  | Content Cell  |          |
+| Requirement identifier | Requirement | Developed |
+| :---         |     :---:      |          ---: |
+| git status   | git status     | git status    |
+| git diff     | git diff       | git diff      |
