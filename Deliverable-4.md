@@ -10,8 +10,7 @@
 |Supply space|I, as a user, want to provide my space for people to rent it and host their events|Yes|
 |Look for services|I, as an event organizer, want to be able to search for and hire supplier services such as decoration, sound installation, etc. to ensure that the event runs correctly.|No|
 |Like an event|I, as user want to like an event that catches my attention|Yes|
-|Chat with involved people|
-I, as an organizer, want a tool to communicate with the people involved in the event to have full control of the administration.|No|
+|Chat with involved people|I, as an organizer, want a tool to communicate with the people involved in the event to have full control of the administration.|No|
 
 # 2. Poster
 ![Infografía](https://github.com/sebas230704/Integrative-project/blob/main/EntregasTeoricas/InfografiaEntregaFinal.jpg)
