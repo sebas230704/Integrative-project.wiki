@@ -1,5 +1,5 @@
 # 1. Project requirements
 | Requirement identifier | Requirement | Developed (Yes/no) |
 | :---:         |     :---:      |          :---: |
-| git status   | git status     | git status    |
+| Custom invitations   | I as an administrator want to custom invitations to direct them to a specific public     | No |
 | git diff     | git diff       | git diff      |
